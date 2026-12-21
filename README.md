@@ -60,7 +60,6 @@ Invalid URLs are rejected without a verdict. If a supported warning is found and
 | Detection engine | JavaScript, ported from Python |
 | Browser extension | Chrome Manifest V3 |
 | Private development backend | Python, Flask; not required or bundled |
-| Historical machine learning research | scikit-learn, pandas; not part of the released detector |
 | Verification | Python unittest, Node.js, Chrome |
 
 ## Testing and verification
