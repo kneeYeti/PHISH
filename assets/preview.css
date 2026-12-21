@@ -1,0 +1,67 @@
+.browser-window .browser-chrome { padding-inline-start: clamp(.65rem, 2vw, 1.4rem); }
+.browser-tab:has(.tab-icon)::before { content: none; }
+.tab-icon { display: block; flex: none; margin-right: 4px; }
+.browser-window { --form-top: clamp(20px, 2.6vw, 38px); padding-bottom: clamp(8px, 1.4vw, 14px); }
+
+#result.result-window {
+  width: 100%;
+  min-width: 0;
+  margin: .9rem 0 0;
+  padding: 5px;
+  border: 1px solid var(--forest);
+  border-radius: 0;
+  background: var(--cream);
+  box-shadow: var(--frame-bevel);
+}
+
+.result-titlebar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  padding: .12rem .18rem .12rem .7rem;
+  border-bottom: 1px solid var(--forest);
+  background: var(--rose);
+  color: var(--forest);
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+.window-close { width: 1.9rem; min-height: 1.9rem; padding: .1rem; line-height: 1; }
+@media (pointer: coarse) { .window-close { width: 2.25rem; min-height: 2.25rem; } }
+.result-inner { padding: clamp(.68rem, 2.3vw, 1.15rem); }
+#result #verdict { font-size: clamp(1.02rem, 4.17vw, 1.4rem); margin: 0; text-wrap: pretty; }
+#result #verdict:focus-visible { outline: 0; box-shadow: -3px 0 var(--focus); }
+#result #summary { margin: .2rem 0 .58rem; }
+.result-coverage { margin: 0 0 .8rem; padding: .42rem .65rem; border-left: 2px solid var(--line); background: var(--neutral-surface); }
+.destination-field { margin: .6rem 0; padding: .4rem .7rem; background: var(--paper); border: 1px solid var(--line); }
+.destination-field dt { color: var(--muted); font-size: .8rem; }
+.destination-field dd { margin: .04rem 0 0; font-weight: 700; overflow-wrap: anywhere; }
+.result-note { margin: .6rem 0; }
+.result-note h3 { margin: 0 0 .15rem; }
+.result-note p { margin: 0; }
+#primary-warning { padding: .45rem .65rem; border-left: 2px solid var(--warning); background: var(--warning-surface); }
+#technical-details { margin-top: .8rem; border-block: 1px solid var(--line); }
+#technical-details > summary { min-height: 44px; padding: .62rem .15rem; font-weight: 700; cursor: pointer; }
+#technical-details > summary:hover { background: var(--paper); }
+#technical-details h3 { margin: .65rem 0 .2rem; }
+#technical-details ul { margin: 0 0 .7rem; }
+.result-caveat { margin: .7rem 0 0; color: var(--muted); font-size: .9rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .browser-window.is-retrieving .hook {
+    animation: preview-retrieve .5s ease-in-out;
+    transform-origin: top left;
+  }
+  .browser-window.is-retrieving .rod,
+  .browser-window.is-retrieving .fishing-line {
+    animation: preview-rod .5s ease-in-out;
+    transform-origin: 130px 112px;
+  }
+  @keyframes preview-retrieve {
+    50% { transform: scaleY(.89); }
+  }
+  @keyframes preview-rod {
+    50% { transform: rotate(-3deg); }
+  }
+}
