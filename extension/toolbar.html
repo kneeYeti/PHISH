@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="retro.css">
+  <title>PHISH!</title>
+</head>
+<body class="phish-toolbar">
+  <main class="phish-panel">
+    <header class="phish-bar"><img src="assets/mochi-cat-16.png" width="16" height="16" alt=""> PHISH!</header>
+    <section class="phish-body">
+      <p>Use “Analyse with PHISH!” on a link or selected URL. If the browser prevents an in-page result, paste the URL here.</p>
+      <form id="analyse" autocomplete="off" novalidate>
+        <label for="address">Enter a URL</label>
+        <input id="address" autofocus type="text" inputmode="url" autocomplete="off" spellcheck="false"
+               aria-describedby="local-note" placeholder="https://example.org/">
+        <button type="submit" disabled>Analyse</button>
+      </form>
+      <p id="local-note">PHISH! checks the text locally without opening it. Avoid pasting passwords or private tokens.</p>
+    </section>
+    <div id="result"></div>
+  </main>
+  <script type="module" src="toolbar.mjs"></script>
+</body>
+</html>

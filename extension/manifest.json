@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "PHISH!",
+  "version": "1.1.0",
+  "minimum_chrome_version": "106",
+  "description": "Assess URL deception patterns locally without opening the link.",
+  "permissions": ["contextMenus", "activeTab", "scripting"],
+  "background": {"service_worker": "worker.mjs", "type": "module"},
+  "icons": {
+    "16": "assets/mochi-cat-16.png",
+    "32": "assets/mochi-cat-32.png",
+    "48": "assets/mochi-cat-48.png",
+    "128": "assets/mochi-cat-128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'"
+  },
+  "action": {
+    "default_title": "PHISH!: paste a URL or use the right-click menu",
+    "default_icon": {"16": "assets/mochi-cat-16.png", "32": "assets/mochi-cat-32.png"},
+    "default_popup": "toolbar.html"
+  }
+}

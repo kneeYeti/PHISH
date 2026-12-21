@@ -1,0 +1,62 @@
+:host {
+  all: initial;
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  pointer-events: none;
+  color-scheme: light;
+}
+.phish-panel, .phish-panel * { box-sizing: border-box; }
+.phish-panel {
+  color: #404e3b;
+  background: #f7f3e7;
+  font: 15px/1.45 "Trebuchet MS", "Segoe UI", sans-serif;
+  border: 1px solid #404e3b;
+  padding: 5px;
+  box-shadow: inset 3px 3px #fffdf2, inset -3px -3px #737d6a, 5px 5px #404e3b36;
+  overflow-wrap: anywhere;
+}
+:host .phish-panel {
+  margin: 0;
+  position: fixed;
+  inset: 16px 16px auto auto;
+  width: min(350px, calc(100vw - 32px));
+  max-height: calc(100dvh - 40px);
+  overflow: auto;
+  pointer-events: auto;
+}
+.phish-bar {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 3px 5px 3px 9px;
+  border-bottom: 1px solid #404e3b;
+  background: #dca9b1;
+  font-weight: bold;
+}
+.phish-bar button { margin-left: auto; }
+.phish-body { padding: 10px; }
+.phish-body > :first-child { margin-top: 0; }
+.phish-panel h2 { font-size: 1.1em; margin: .35em 0; line-height: 1.2; }
+.phish-panel p { margin: .4em 0; }
+.phish-panel summary { margin-top: .6em; cursor: pointer; font-weight: bold; }
+.phish-panel ul { margin: .4em 0; padding-inline-start: 1.3em; }
+.phish-panel li + li { margin-top: .3em; }
+.phish-panel button, .phish-panel input { font: inherit; color: inherit; }
+.phish-panel button {
+  background: #f7f3e7;
+  border: 1px solid #404e3b;
+  box-shadow: inset 2px 2px #fffdf2, inset -2px -2px #737d6a;
+  padding: 3px 8px;
+  cursor: pointer;
+}
+.phish-panel :focus-visible { outline: 2px solid #355637; outline-offset: 2px; }
+.phish-art { display: block; width: 72px; height: 72px; margin: 0 auto; object-fit: contain; }
+.phish-panel[data-warning="true"] h2 { color: #744715; }
+@media (prefers-reduced-motion: no-preference) {
+  :host .phish-panel { animation: phish-reveal .18s ease-out both; }
+  @keyframes phish-reveal { from { opacity: 0; } to { opacity: 1; } }
+}
+.phish-toolbar { width: 340px; margin: 0; padding: 8px; background: #bac8b1; }
+#address { width: 100%; padding: 6px; margin-block: 4px 6px; border: 1px solid #404e3b; }
+#result:empty { display: none; }

@@ -1,0 +1,30 @@
+PHISH! Personal Use Licence
+
+Copyright (c) the PHISH! rights holder. All rights reserved.
+
+PHISH! project source code and original project materials are proprietary.
+You may view the source, download an official copy, and install, run and
+make copies reasonably necessary for your own personal, non-commercial use.
+
+Except as permitted above, by applicable law, or by the terms of the
+hosting platform for material hosted there (including GitHub's public
+repository viewing and forking functionality), no permission is granted
+to modify, redistribute, sublicense, sell, or commercially use the
+proprietary portions without separate permission from the rights holder.
+This is not an open-source licence.
+
+Applicable rights in the original PHISH! branding, including its name,
+wordmark, mascot and icons, are reserved. Display as part of normal
+personal use is permitted; no separate right to use the branding or
+imply affiliation or endorsement is granted.
+
+Third-party materials are governed by their own terms, as identified in
+notices/THIRD-PARTY-NOTICES.md and, for the website, the associated asset
+notices. Nothing in this licence limits rights granted under those terms,
+including the MPL 2.0 rights in the Public Suffix List source. See the
+artwork provenance for owner-supplied generated material; no exclusive
+rights in AI-generated output are asserted here.
+
+PHISH! is provided as is, without warranties to the extent permitted by
+applicable law. It does not verify that a destination is safe. Nothing in
+this notice limits rights or remedies that cannot lawfully be limited.
