@@ -26,7 +26,7 @@ PHISH! is an explainable URL analyser that runs on your device. Paste a URL into
 <table>
   <tr>
     <td align="center" valign="top" width="50%">
-      <img src="screenshots/extension.png" width="100%" alt="No strong suspicious patterns detected">
+      <img src="screenshots/extension-no suspicion.png" width="100%" alt="No strong suspicious patterns detected">
     </td>
     <td align="center" valign="top" width="50%">
       <img src="screenshots/extension-warning.png.png" width="100%" alt="Suspicious patterns with expanded evidence">
@@ -34,7 +34,7 @@ PHISH! is an explainable URL analyser that runs on your device. Paste a URL into
   </tr>
   <tr>
     <td align="center">No strong suspicious patterns</td>
-    <td align="center">Suspicious patterns and supporting evidence</td>
+    <td align="center">Suspicious patterns detected</td>
   </tr>
 </table>
 
