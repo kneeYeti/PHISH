@@ -14,9 +14,29 @@
 
 PHISH! is an explainable URL analyser that runs on your device. Paste a URL into the website or extension toolbar, or right-click a hyperlink or selected URL in Chrome to analyse it in place.
 
+
+
+**Website preview**
+
+
 ![PHISH! website with the fishing cat mascot and URL analyser](screenshots/website.png)
 
-![PHISH! Chrome extension displaying an assessment for example.org](screenshots/extension.png)
+**Chrome extension preview**
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="screenshots/extension.png" width="100%" alt="No strong suspicious patterns detected">
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="screenshots/extension-warning.png" width="100%" alt="Suspicious patterns with expanded evidence">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">No strong suspicious patterns</td>
+    <td align="center">Suspicious patterns and supporting evidence</td>
+  </tr>
+</table>
 
 ## What PHISH! checks
 
